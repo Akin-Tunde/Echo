@@ -1,0 +1,21 @@
+{
+  "name": "Echo",
+  "address": "0x54bca03afcb7753e2135a82b3439acc876254471",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "who",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "filePath": "Echo/Echo.sol",
+  "pinnedAt": 1754297872415
+}
